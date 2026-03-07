@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, Мама!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .container {
+            z-index: 2;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 15px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #fff;
+            text-shadow: 0 0 10px #ff0080, 0 0 20px #ff0080;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        /* Анимация фейерверков */
+        .firework {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            box-shadow: 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff;
+            animation: firework 2s infinite;
+        }
+
+        .firework:nth-child(2) { left: 20%; top: 30%; animation-delay: 0.5s; }
+        .firework:nth-child(3) { left: 80%; top: 40%; animation-delay: 1.2s; }
+        .firework:nth-child(4) { left: 40%; top: 70%; animation-delay: 0.8s; }
+        .firework:nth-child(5) { left: 70%; top: 80%; animation-delay: 1.5s; }
+
+        @keyframes firework {
+            0% { transform: translate(-50%, 60vh); width: 4px; opacity: 1; }
+            50% { width: 4px; opacity: 1; }
+            100% {
+                width: 100px;
+                box-shadow: 
+                    -120px -120px #ff0080, 120px -120px #00ff00, 
+                    -120px 120px #00ffff, 120px 120px #ffff00,
+                    0px -150px #ff0000, 0px 150px #fff;
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+
+    <div class="container">
+        <h1>С 8 Марта, дорогая Мама!</h1>
+        <p>
+            Пусть в этот день весенними лучами<br>
+            Вам улыбнутся люди и цветы,<br>
+            И пусть всегда идут по жизни с Вами<br>
+            Любовь, здоровье, счастье и мечты.<br><br>
+            Спасибо за твое тепло, терпение и бесконечную доброту. <br>
+            Ты — самое светлое, что есть в моей жизни!
+        </p>
+    </div>
+
+</body>
+</html>
